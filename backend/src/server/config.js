@@ -6,6 +6,6 @@ const configVariables = {
   mongoURL:
     process.env.MONGO_URL || "",
   PORT: Number(process.env.PORT) || 8080,
-  JWT_SECRET: "d@1lYg0_TRuWiX",
+  JWT_SECRET: "u@s#r3tK3y12345",
 };
 export default configVariables;
